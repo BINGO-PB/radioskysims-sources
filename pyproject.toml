@@ -7,6 +7,7 @@ name = "radioskysims-sources"
 version = "0.1.0"
 description = "Fontes de sinal do RadioSkySim: satélites GNSS, fontes locais (Sol), fontes de rádio, cosmologia e catálogos."
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11,<=3.14"
 authors = [
   { name = "Luciano Barosi", email = "lbarosi@df.ufcg.edu.br" },
@@ -52,8 +53,8 @@ dev = [
 radioskysim-sources = "radioskysims_sources.interfaces.cli.sources_cli:main"
 
 [project.urls]
-Homepage = "https://github.com/barosil/RadioSkySim"
-"Bug Tracker" = "https://github.com/barosil/RadioSkySim/issues"
+Homepage = "https://github.com/BINGO-PB/radioskysims-sources"
+"Bug Tracker" = "https://github.com/BINGO-PB/radioskysims-sources/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/radioskysims_sources"]
